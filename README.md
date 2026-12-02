@@ -47,6 +47,14 @@ so a deploy uploads only the site shell. It is intended for
 `https://everythingstar-foss.happypaul55.com`. Raw GitHub sends CORS headers,
 so a game on another origin can fetch the playlist, charts and audio.
 
+## Social cards
+
+`public/og-image.png` (1200×630) is the Open Graph/Twitter card and
+`.github/social-preview.png` (1280×640) is the GitHub repository preview. Both
+are rendered from `scripts/og-card.html` with `bun run cards` (Playwright; run
+`bunx playwright install chromium` once). GitHub does not read the repo file
+automatically: upload it under Settings → General → Social preview.
+
 ## Using the library
 
 Press **Add to EverythingStar** on this site — the home page adds the whole
